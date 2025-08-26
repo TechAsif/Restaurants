@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Resturants.Domain", "Restur
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Resturants.Application", "Resturants.Application\Resturants.Application.csproj", "{FAB9D759-5F43-4B70-A4DB-48F972E59F99}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Resturants.Infrastructure", "Resturants.Infrastructure\Resturants.Infrastructure.csproj", "{13828083-DECD-4FC2-9619-C65AFA4661AD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +32,9 @@ Global
 		{FAB9D759-5F43-4B70-A4DB-48F972E59F99}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FAB9D759-5F43-4B70-A4DB-48F972E59F99}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FAB9D759-5F43-4B70-A4DB-48F972E59F99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13828083-DECD-4FC2-9619-C65AFA4661AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13828083-DECD-4FC2-9619-C65AFA4661AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13828083-DECD-4FC2-9619-C65AFA4661AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13828083-DECD-4FC2-9619-C65AFA4661AD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
